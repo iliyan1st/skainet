@@ -186,6 +186,22 @@ RETRY_DELAYS = (2, 5, 15, 30)  # seconds to wait before each retry (429s from Gi
 class TranslationError(Exception):
     """Google Translate kept failing after all retries."""
 
+# Words every English sentence has but a list of names/products ("IQM, OQC, Oxford Ionics") doesn't
+EN_FUNCTION_WORDS = re.compile(
+    r"\b(the|and|to|of|is|are|with|for|that|this|it|you|your|we|our|in|on|can|will|has|have|was|from)\b", re.I)
+
+def untranslated_segment(segments: list) -> str | None:
+    """Return the first source sentence Google sent back still in English, if any.
+
+    From GitHub runner IPs the free endpoint sometimes answers 200 but leaves some
+    sentences untranslated, which used to end up mixed into Bulgarian articles.
+    """
+    for seg in segments:
+        out, src = seg[0] or "", seg[1] or ""
+        if not has_cyrillic(out) and len(EN_FUNCTION_WORDS.findall(src)) >= 3:
+            return src
+    return None
+
 def google_translate(texts: list[str]) -> list[str]:
     """Translate a list of short texts to Bulgarian.
 
@@ -210,6 +226,9 @@ def google_translate(texts: list[str]) -> list[str]:
                 )
                 resp.raise_for_status()
                 data = resp.json()
+                english = untranslated_segment(data[0])
+                if english:
+                    raise ValueError(f"sentence came back untranslated: {english[:60]!r}")
                 results.append("".join(part[0] for part in data[0] if part[0]))
                 break
             except Exception as e:

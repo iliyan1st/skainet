@@ -7,6 +7,12 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://skainet-vert.vercel.app/article/gpt-63-astra-pomogna-za-vazstanovyavane-na-dostapa-do-laptop</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://skainet-vert.vercel.app/article/anthropics-plan-to-block-claude-from-llm-pretraining-researc</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -596,12 +602,6 @@
   </url>
   <url>
     <loc>https://skainet-vert.vercel.app/article/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-sm</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://skainet-vert.vercel.app/article/internal-memo-chief-product-officer-chris-cox-lays-out-metas</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

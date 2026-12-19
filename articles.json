@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:28:45.567642+00:00",
+  "generated_at": "2026-12-19T04:29:30.620519+00:00",
   "count": 101,
   "articles": [
     {
@@ -19,8 +19,8 @@
       "title_en": "ChatGPT’s Skydive voice control is now on Windows",
       "category": "AI НОВИНИ",
       "tag": "tag-ai",
-      "techmeme": false,
-      "importance": 1
+      "techmeme": true,
+      "importance": 4
     },
     {
       "id": "c55bc3edf8c0",
@@ -679,8 +679,8 @@
       "title_en": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "category": "AI НОВИНИ",
       "tag": "tag-ai",
-      "techmeme": false,
-      "importance": 3
+      "techmeme": true,
+      "importance": 6
     },
     {
       "id": "b89128e1b992",
@@ -1179,8 +1179,8 @@
       "title_en": "From better models to faster inference with Etched",
       "category": "AI НОВИНИ",
       "tag": "tag-ai",
-      "techmeme": false,
-      "importance": 3
+      "techmeme": true,
+      "importance": 6
     },
     {
       "id": "cdb7e98492b5",

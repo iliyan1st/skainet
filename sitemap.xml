@@ -2,9 +2,57 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://skainet-vert.vercel.app/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://skainet-vert.vercel.app/article/sources-anthropic-expects-meaningful-rsi-as-early-as-mid-202</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://skainet-vert.vercel.app/article/the-outcome-era-of-ai-belongs-to-the-specialists-10-vertical</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://skainet-vert.vercel.app/article/moonshot-ai-unveils-kimi-k32-flash-its-first-flash-model-tou</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://skainet-vert.vercel.app/article/agent-harness-developer-earendil-raises-25m-in-seed-funding</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://skainet-vert.vercel.app/article/metas-muse-agents-can-now-talk-to-other-muse-agents-and-coll</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://skainet-vert.vercel.app/article/micro1-acquires-ai-agent-startup-openhands-for-100m</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://skainet-vert.vercel.app/article/baltimore-based-apkudo-which-uses-ai-to-grade-used-phones-an</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://skainet-vert.vercel.app/article/desert-ant-labs-raises-225m-to-run-small-ai-models-on-phones</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://skainet-vert.vercel.app/article/anthropic-and-openai-announce-new-models-as-safety-debate-in</loc>
@@ -103,6 +151,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://skainet-vert.vercel.app/article/timothee-chalamet-draws-praise-from-democrats-after-his-snl</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://skainet-vert.vercel.app/article/ai-training-data-startup-micro1-agrees-to-acquire-ai-coding</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -116,6 +170,18 @@
   </url>
   <url>
     <loc>https://skainet-vert.vercel.app/article/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-m</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://skainet-vert.vercel.app/article/ai-chatbot-companies-are-blocking-independent-tests-for-ment</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://skainet-vert.vercel.app/article/new-york-requires-ai-developers-to-disclose-what-data-they-t</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -139,7 +205,25 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://skainet-vert.vercel.app/article/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-spe</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://skainet-vert.vercel.app/article/from-prompt-to-action-agentic-control-of-microduck-in-isaac</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://skainet-vert.vercel.app/article/dalpha-raises-35m-to-build-ai-that-can-predict-human-behavio</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://skainet-vert.vercel.app/article/morgan-stanley-do-2028-godina-izchislitelnata-moshtnost-za-o</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -301,6 +385,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://skainet-vert.vercel.app/article/bil-geyts-ochakva-ai-da-promeni-ofis-rabotata-oshte-prez-sle</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://skainet-vert.vercel.app/article/opinion-token-maxxing-is-the-new-vanity-metric-in-ai</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -344,6 +434,12 @@
   </url>
   <url>
     <loc>https://skainet-vert.vercel.app/article/rotterdam-based-legal-ai-startup-zeno-acquired-by-wolters-kl</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://skainet-vert.vercel.app/article/ai-agenti-si-organiziraha-grupova-svatba-i-sazdadoha-dashter</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -398,6 +494,12 @@
   </url>
   <url>
     <loc>https://skainet-vert.vercel.app/article/updating-claudes-constitution</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://skainet-vert.vercel.app/article/piloting-a-speed-limit-on-ai-self-improvement</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -500,108 +602,6 @@
   </url>
   <url>
     <loc>https://skainet-vert.vercel.app/article/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://skainet-vert.vercel.app/article/idei-tekstove-subtitri-i-publikuvane-ii-poema-4-etapa-ot-rab</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://skainet-vert.vercel.app/article/openai-claims-to-have-solved-another-prestigious-millennium</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://skainet-vert.vercel.app/article/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-ded</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://skainet-vert.vercel.app/article/openai-claims-its-internal-ai-model-has-cracked-another-majo</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://skainet-vert.vercel.app/article/te-znayat-neshto-spetsialisti-po-sigurnost-na-ai-masovo-napu</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://skainet-vert.vercel.app/article/a-look-at-the-chan-zuckerberg-initiatives-biohub-which-relea</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://skainet-vert.vercel.app/article/chinas-world-ai-cooperation-organization-officially-begins-o</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://skainet-vert.vercel.app/article/i-let-openais-skydive-loose-on-my-iphoneand-i-could-barely-k</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://skainet-vert.vercel.app/article/nvidia-zasili-kontrola-varhu-otdavaneto-pod-naem-na-ai-uskor</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://skainet-vert.vercel.app/article/simple-ai-agents-outperform-complex-analysis-tools-at-detect</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://skainet-vert.vercel.app/article/kak-sarvarite-izmestiha-avtomobilite-v-erata-na-ai</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://skainet-vert.vercel.app/article/anthropic-shte-zabrani-na-claude-da-pomaga-pri-sazdavaneto-n</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://skainet-vert.vercel.app/article/bosch-i-microsoft-razrabotvat-ai-za-avtomobili-koyto-shte-ra</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://skainet-vert.vercel.app/article/broyat-na-hakerskite-ataki-s-pomoshtta-na-ai-se-e-uvelichil</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://skainet-vert.vercel.app/article/terray-therapeutics-which-uses-ai-to-accelerate-small-molecu</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://skainet-vert.vercel.app/article/germany-based-energy-and-environmental-commodities-marketpla</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://skainet-vert.vercel.app/article/japanese-sovereign-ai-consortium-noetra-led-by-softbank-sony</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
